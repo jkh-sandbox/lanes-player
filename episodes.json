@@ -3,6 +3,18 @@
   "tagline": "A weekly briefing from the lanes",
   "episodes": [
     {
+      "id": "2026-12-19",
+      "title": "Episode 4: Sell the fix, rent out the intelligence",
+      "date": "2026-12-19",
+      "date_label": "19 December 2026",
+      "duration_seconds": 1813,
+      "duration_label": "30 min",
+      "chapters": 9,
+      "cover": "episodes/2026-12-19/episode-cover.jpg",
+      "url": "episodes/2026-12-19/",
+      "audio": "episodes/2026-12-19/episode.mp3"
+    },
+    {
       "id": "2026-12-05",
       "title": "Episode 3: Software is aluminium",
       "date": "2026-12-05",
